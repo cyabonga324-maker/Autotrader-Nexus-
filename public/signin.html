@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en" class="dark" data-theme="dark" style="--primary: 195 85% 55%; --primary-glow: 195 90% 65%; --accent: 195 85% 55%; --accent-2: 240 80% 60%; --accent-glow: 195 90% 60% / 0.35; --ring: 195 85% 55%; --sidebar-primary: 195 85% 55%; --sidebar-ring: 195 85% 55%; --brand-hue: 195; --brand-alt: 240; --background: 0 0% 0%; --foreground: 0 0% 100%; --card: 0 0% 100% / 0.08; --card-foreground: 0 0% 100%; --popover: 0 0% 5%; --popover-foreground: 0 0% 100%; --secondary: 0 0% 100% / 0.06; --secondary-foreground: 0 0% 100%; --muted: 0 0% 100% / 0.06; --muted-foreground: 0 0% 100% / 0.65; --border: 0 0% 100% / 0.15; --input: 0 0% 100% / 0.1; --glass-bg: 0 0% 100% / 0.08; --glass-border: 0 0% 100% / 0.15; --glass-highlight: 0 0% 100% / 0.25; --text-secondary: 0 0% 100% / 0.65; --text-tertiary: 0 0% 100% / 0.4; --sidebar-background: 0 0% 5%; --sidebar-foreground: 0 0% 100% / 0.85; --sidebar-accent: 0 0% 100% / 0.08; --sidebar-accent-foreground: 0 0% 100%; --sidebar-border: 0 0% 100% / 0.1;">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sign in — Autotrader Nexus</title><link rel="icon" type="image/png" href="img/nexus-bot-fab.png">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/panel.css"><link rel="stylesheet" href="css/extra.css"></head>
+<body><div id="root"><div class="site-matched"><div class="bg-mesh"></div>
+<main class="relative z-[1] flex items-center justify-center min-h-screen p-6"><div class="w-full max-w-[460px]"><div class="glass-card mentor-auth-card"><div class="p-9 md:py-11 md:px-10 flex flex-col justify-center">
+<div class="flex flex-col items-center gap-3.5 mb-9"><div class="auth-logo-plinth"><img src="img/nexus-bot.png" alt="Autotrader Nexus"></div>
+<div class="text-center"><h1 class="text-[26px] font-bold tracking-tight leading-tight auth-brand-title">AUTOTRADER NEXUS</h1><p class="text-[13px] font-medium text-muted-foreground uppercase tracking-wider mt-1">Owner Dashboard</p></div></div>
+
+<div id="v-login" style="display:none"><p class="text-[17px] font-semibold text-center text-muted-foreground mb-7">Sign In</p>
+<form id="f-login" class="flex flex-col gap-3.5"><input id="l-email" type="email" placeholder="Email address" required class="glass-input" autocomplete="username"><input id="l-pass" type="password" placeholder="Password" required class="glass-input" autocomplete="current-password">
+<p id="l-err" style="display:none;color:#fb7185;font-size:13px;font-weight:600;margin:0"></p><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium h-10 px-4 py-2 btn-glass-primary mt-2" type="submit">Sign In</button></form>
+<div class="flex flex-col items-center gap-4 mt-6"><div class="glass-divider"></div><p class="text-sm text-muted-foreground/60 text-center">Private owner access only. There is no public sign-up.</p></div></div>
+
+<div id="v-setup" style="display:none"><p class="text-[17px] font-semibold text-center text-muted-foreground mb-2">Create Owner Account</p><p class="text-sm text-muted-foreground/60 text-center mb-6">One-time setup. After this, nobody else can ever register.</p>
+<form id="f-setup" class="flex flex-col gap-3.5"><input id="s-email" type="email" placeholder="Owner email address" required class="glass-input"><input id="s-pass" type="password" placeholder="Password (10+ characters)" minlength="10" required class="glass-input"><input id="s-token" type="password" placeholder="Setup code (SETUP_TOKEN from your server)" required class="glass-input">
+<p id="s-err" style="display:none;color:#fb7185;font-size:13px;font-weight:600;margin:0"></p><button class="inline-flex items-center justify-center gap-2 whitespace-nowrap rounded-md text-sm font-medium h-10 px-4 py-2 btn-glass-primary mt-2" type="submit">Create Account</button></form></div>
+
+<div id="v-blocked" style="display:none;text-align:center"><p class="text-[17px] font-semibold mb-3" style="color:#fb7185">ACCESS DENIED</p><p class="text-sm text-muted-foreground">This device was blocked from owner sign-in and the owner has been emailed an alert.</p><a href="/" class="btn-glass-primary inline-flex items-center justify-center gap-2 rounded-md text-sm font-medium h-10 px-4 py-2 mt-6">Back to home</a></div>
+</div></div></div></main></div></div><script src="js/common.js"></script><script src="js/signin.js"></script></body></html>
