@@ -3,7 +3,8 @@
   "version": "2.5.4",
   "private": true,
   "scripts": {
-    "start": "node --env-file=.env server.js"
+    "start": "node server.js",
+    "dev": "node --env-file=.env server.js"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
